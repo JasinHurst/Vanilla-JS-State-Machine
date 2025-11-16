@@ -1,0 +1,68 @@
+body {
+    background: #1f1f1f;
+    color: #fbf2f2;
+    font-family: sans-serif;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.app {
+    background: #2a2a2a;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 0 20px #00000055;
+}
+
+h1 {
+    color: #ff6600;
+    margin-bottom: 20px;
+}
+
+#view {
+    font-size: 3rem;
+    margin: 25px 0;
+}
+
+.controls button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #ff6600;
+    color: #1f1f1f;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.controls button:hover {
+    background: rgb(12, 228, 117);
+    color: #1f1f1f;
+}
+
+/* Box that wraps the count + mode text */
+.view-box {
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: all 0.25s ease;
+}
+
+/* Normal mode styles */
+.view-normal {
+    background: #2a2a2a;
+    color: #fbf2f2;
+    border: 2px solid #ff6600;
+}
+
+/* Alternate mode styles */
+.view-alternate {
+    background: #ff6600;
+    color: #1f1f1f;
+    border: 2px solid rgb(12, 228, 117);
+    transform: scale(1.03);
+    box-shadow: 0 0 15px #00000088;
+}
